@@ -150,8 +150,8 @@ textarea.inp{min-height:62px;resize:vertical;font-weight:500}
 
   <section>
     <div class="panel">
-      <h2>Есть ли кладовки в Петербурге и Москве?</h2>
-      <p class="xp">Сервис <span class="nw">PRO-KLADOVKI</span> больше всего ищет кладовки в Петербурге и Москве. Если у Вас или Ваших инвесторов есть такие на продажу, напишите адрес, площадь и цену.</p>
+      <h2>Кладовки инвесторов тоже можно предложить</h2>
+      <p class="xp">Если у инвесторов, которые покупали кладовки вместе с Вами, есть кладовки на продажу, впишите их сюда: город, адрес, площадь и цену.</p>
       <textarea class="inp" id="spbMsk" placeholder="например: Петербург, ЖК …, кладовка 4&nbsp;м², 600&nbsp;000&nbsp;₽"></textarea>
     </div>
   </section>
@@ -418,7 +418,7 @@ function report() {
   });
   else L.push("пока ни одна не отмечена");
   const sm = spbTxt().trim();
-  if (sm) L.push("", "ПЕТЕРБУРГ И МОСКВА", sm);
+  if (sm) L.push("", "КЛАДОВКИ ИНВЕСТОРОВ", sm);
   return L.join("\n");
 }
 async function copy(t) { try { await navigator.clipboard.writeText(t); return true; } catch (e) { const ta = $("#mtext"); ta.focus(); ta.select(); try { return document.execCommand("copy"); } catch (x) { return false; } } }
