@@ -122,7 +122,7 @@ textarea.inp{min-height:62px;resize:vertical;font-weight:500}
   <ol class="steps">
     <li>Нажмите «Продана» или «В продаже».</li>
     <li>Впишите даты и суммы, которые помните. Пустые поля можно оставить.</li>
-    <li>Если кладовку можно предложить сервису <span class="nw">PRO-KLADOVKI</span>, нажмите «В продаже», поставьте галочку и впишите цену.</li>
+    <li><span>Если кладовку можно предложить сервису <span class="nw">PRO-KLADOVKI</span>, нажмите «В продаже», поставьте галочку и впишите цену.</span></li>
     <li>В конце нажмите «Отправить Денису» внизу экрана.</li>
   </ol>
 </div></header>
@@ -152,7 +152,7 @@ textarea.inp{min-height:62px;resize:vertical;font-weight:500}
     <div class="panel">
       <h2>Есть ли кладовки в Петербурге и Москве?</h2>
       <p class="xp">Сервис <span class="nw">PRO-KLADOVKI</span> больше всего ищет кладовки в Петербурге и Москве. Если у Вас или Ваших инвесторов есть такие на продажу, напишите адрес, площадь и цену.</p>
-      <textarea class="inp" id="spbMsk" placeholder="например: Петербург, ЖК …, кладовка 4 м², 600 000 ₽"></textarea>
+      <textarea class="inp" id="spbMsk" placeholder="например: Петербург, ЖК …, кладовка 4&nbsp;м², 600&nbsp;000&nbsp;₽"></textarea>
     </div>
   </section>
 
@@ -325,7 +325,7 @@ function card(u) {
       ${u.area ? "" : `<label class="mt">Площадь, м²<input class="inp" inputmode="decimal" placeholder="например, 4,5" data-k="area2" value="${String(d.area2 || "").replace(/"/g, "&quot;")}"></label>`}
       <label class="tog"><input type="checkbox" data-k="rented" ${d.rented ? "checked" : ""}>Сейчас сдаётся в аренду</label>
       <label ${d.rented ? "" : "hidden"} data-rent>Аренда, ₽ в месяц<input class="inp" inputmode="numeric" placeholder="например, 3 500" data-k="rent" data-m="1" value="${fmtIn(d.rent)}"></label>
-      <div class="pk"><label class="tog"><input type="checkbox" data-k="pk" ${d.pk ? "checked" : ""}>Можно предложить сервису <span class="nw">PRO-KLADOVKI</span></label>
+      <div class="pk"><label class="tog"><input type="checkbox" data-k="pk" ${d.pk ? "checked" : ""}><span>Можно предложить сервису <span class="nw">PRO-KLADOVKI</span></span></label>
         <div class="xs">Сервис может выставить кладовку на продажу у себя или купить её сам.</div></div>
     </div>
     <div class="grp"><label>Комментарий<textarea class="inp" data-k="note" placeholder="например: продавали через Авито, покупатель — сосед по дому">${(d.note || "").replace(/</g, "&lt;")}</textarea></label></div>
